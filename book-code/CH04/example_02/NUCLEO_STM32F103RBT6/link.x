@@ -19,7 +19,6 @@ SECTIONS
     /* Second entry: internal exceptions' table */
     KEEP(*(.vector_table.exceptions));
 
-    /* [TODO] Add the INTERRUPT table */
     KEEP(*(.vector_table.interrupts));
   } > FLASH
 
