@@ -46,7 +46,7 @@ Core 0
     Frame 1: __bkpt @ 0x0000000008000f60
        ./asm/lib.rs:51:17
     Frame 2: panic @ 0x08000496
-       /home/dcabanis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/panic-semihosting-0.6.0/src/lib.rs:84:15
+       /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/panic-semihosting-0.6.0/src/lib.rs:84:15
 ```
 
 ## Expected output — Path B (OpenOCD)

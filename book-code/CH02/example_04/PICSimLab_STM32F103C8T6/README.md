@@ -18,6 +18,8 @@ cargo build
 
 The `run_picsimlab.sh` script builds the release binary, loads the workspace, launches PICSimLab, and opens a log terminal when one is available.
 
+> **Warning:** `run_picsimlab.sh` deletes the `~/.picsimlab` directory, which holds your PICSimLab settings, and force-quits any running PICSimLab. Back up that directory first if you want to keep your settings.
+
 ```sh
 ./run_picsimlab.sh
 ```

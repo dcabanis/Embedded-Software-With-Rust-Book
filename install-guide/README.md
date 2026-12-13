@@ -63,6 +63,14 @@ cargo install flip-link         # stack-overflow protection linker for embedded
 cargo install itm               # decode ITM trace data from a file
 ```
 
+For the C interoperability examples (chapter 8), install the binding generators. `bindgen` needs `libclang` at run time:
+
+```bash
+sudo apt install libclang-dev
+cargo install bindgen-cli       # generate Rust bindings from C headers
+cargo install cbindgen          # generate C headers from Rust code
+```
+
 ---
 
 ## 3. ARM cross toolchain
@@ -195,7 +203,7 @@ sudo apt install python3-pip python3-pygments    # syntax highlighting in some t
 | Component | Package(s) |
 |---|---|
 | Base utilities | `build-essential`, `curl`, `git`, `libssl-dev` |
-| Rust | rustup, `thumbv6m/7m/7em` targets, `llvm-tools`, `cargo-binutils`, `cargo-generate`, `flip-link`, `itm` |
+| Rust | rustup, `thumbv6m/7m/7em` targets, `llvm-tools`, `cargo-binutils`, `cargo-generate`, `flip-link`, `itm`, `bindgen-cli`, `cbindgen`, `libclang-dev` |
 | ARM toolchain | `gcc-arm-none-eabi`, `binutils-arm-none-eabi`, `gdb-multiarch`, `qemu-system-arm` |
 | Probes / flashing | `stlink-tools`, `openocd`, `probe-rs` |
 | Serial terminal | `picocom` (and/or `minicom`, `screen`, `putty`) |

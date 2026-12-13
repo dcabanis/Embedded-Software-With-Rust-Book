@@ -1,7 +1,7 @@
 [package]
 name = "freestanding-demo"
 version = "0.1.0"
-authors = ["dcabanis"]
+authors = ["David Cabanis <davidcabanis@gmail.com>"]
 edition = "2024"
 
 [dependencies]

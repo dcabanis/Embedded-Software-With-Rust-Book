@@ -1,0 +1,10 @@
+# Build outputs from Cargo and Zephyr/west
+target/
+build/
+build-c/
+
+# GDB command history
+.gdb_history
+
+# Firmware image produced by run_picsimlab.sh
+app.bin
